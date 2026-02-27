@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pelada Oxentchê</string>
+    <string name="title_activity_main">Pelada Oxentchê</string>
+    <string name="package_name">com.peladaoxentche.app</string>
+    <string name="custom_url_scheme">com.peladaoxentche.app</string>
+</resources>
